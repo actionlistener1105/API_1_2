@@ -24,5 +24,4 @@ public class MBankTestApiGet {
                 // явная проверка перечня валют
                 .body("currency", everyItem(isIn(List.of("RUB", "USD"))));
     }
-
 }
